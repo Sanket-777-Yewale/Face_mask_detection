@@ -1,2 +1,1 @@
-# Face_mask_detection
-detect mask on face or not 
+#whole project on my-new-branch 
